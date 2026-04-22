@@ -1,0 +1,68 @@
+# ===========================
+# PROJECT NOVA — Netlify Config
+# ===========================
+
+[build]
+  publish = "."
+
+# ===========================
+# Cache Headers
+# ===========================
+
+# HTML — 항상 최신 버전 제공
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# CSS / JS — 1년 캐시 (파일명 변경 시 자동 갱신)
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# 폰트 — 1년 캐시
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Access-Control-Allow-Origin = "*"
+
+# 이미지 / SVG — 1주 캐시
+[[headers]]
+  for = "/*.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# ===========================
+# 보안 헤더 (전체 페이지)
+# ===========================
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# ===========================
+# 리다이렉트
+# ===========================
+
+# www → non-www (또는 반대로 설정 가능)
+[[redirects]]
+  from = "https://www.yourdomain.co.kr/*"
+  to   = "https://yourdomain.co.kr/:splat"
+  status = 301
+  force  = true
+
+# 404 fallback
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 404

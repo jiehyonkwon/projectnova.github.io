@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROJECT NOVA — 당신의 이야기를 기다리고 있습니다</title>
+  <meta name="description" content="프로젝트 노바 — 영화, 드라마, 광고, 뮤직비디오 등 영상 제작 전문 프로덕션">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <img src="logo.svg" class="loader-logo" alt="NOVA">
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Grain -->
+  <div class="grain"></div>
+
+  <!-- Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.svg" class="nav-logo-mark" alt="">
+        <span class="nav-logo-text">NOVA</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">HOME</a></li>
+          <li><a href="work.html">WORK</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-label" data-reveal>PROJECT NOVA</p>
+      <h1 class="hero-title">
+        <span class="title-line" data-reveal>당신의 이야기를</span>
+        <span class="title-line" data-reveal>기다리고 있습니다.</span>
+      </h1>
+      <p class="hero-sub" data-reveal>Film &amp; Video Production</p>
+      <a href="contact.html" class="hero-cta magnetic" data-reveal>
+        <span>프로젝트 문의하기</span>
+        <span class="cta-arrow">&rarr;</span>
+      </a>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-text">SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>FILMS</span><span class="marquee-dot"></span>
+      <span>MUSIC VIDEOS</span><span class="marquee-dot"></span>
+      <span>COMMERCIALS</span><span class="marquee-dot"></span>
+      <span>DRAMAS</span><span class="marquee-dot"></span>
+      <span>FASHION FILMS</span><span class="marquee-dot"></span>
+      <span>VIRAL CONTENTS</span><span class="marquee-dot"></span>
+      <span>FILMS</span><span class="marquee-dot"></span>
+      <span>MUSIC VIDEOS</span><span class="marquee-dot"></span>
+      <span>COMMERCIALS</span><span class="marquee-dot"></span>
+      <span>DRAMAS</span><span class="marquee-dot"></span>
+      <span>FASHION FILMS</span><span class="marquee-dot"></span>
+      <span>VIRAL CONTENTS</span><span class="marquee-dot"></span>
+    </div>
+  </div>
+
+  <!-- Video Showcase -->
+  <section class="video-showcase">
+    <div class="showcase-header">
+      <span class="showcase-label">OUR WORK</span>
+      <span class="showcase-title">포트폴리오 미리보기</span>
+    </div>
+
+    <!-- Row 1: Commercial (scrolls left) -->
+    <div class="video-strip-wrapper">
+      <div class="video-strip" id="strip1">
+        <!-- set 1 -->
+        <a class="video-thumb" href="https://youtu.be/1_uN5GwQAd4" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/1_uN5GwQAd4/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/m6m_TDw1T2U" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/m6m_TDw1T2U/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/I7G8douPKlI" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/I7G8douPKlI/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/3VBsLz5Bd5s" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/3VBsLz5Bd5s/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/izCp2ORdL-M" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/izCp2ORdL-M/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/bSTsQcVTBRA" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/bSTsQcVTBRA/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/eU_mo2AgnJY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/eU_mo2AgnJY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/-AVt_sCBFuE" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/-AVt_sCBFuE/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/eqyqpfdISwk" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/eqyqpfdISwk/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/NIGw_PuZL8g" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/NIGw_PuZL8g/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/AZg8gPgHnuo" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/AZg8gPgHnuo/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/ZzE4_wTCebg" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/ZzE4_wTCebg/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/sQOmKm5_VLc" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/sQOmKm5_VLc/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/OtJVvnIsCPY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/OtJVvnIsCPY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/ktHStnJ4ZvQ" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/ktHStnJ4ZvQ/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/qg4vrAhDrPY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/qg4vrAhDrPY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/nay1dYOkm6w" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/nay1dYOkm6w/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/VRF-rSdFD_w" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/VRF-rSdFD_w/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/nu_BNOsxJp8" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/nu_BNOsxJp8/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/7ioC2ZimDKE" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/7ioC2ZimDKE/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtube.com/shorts/pS8-sKt50Pw" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/pS8-sKt50Pw/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <!-- set 2 (duplicate for seamless loop) -->
+        <a class="video-thumb" href="https://youtu.be/1_uN5GwQAd4" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/1_uN5GwQAd4/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/m6m_TDw1T2U" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/m6m_TDw1T2U/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/I7G8douPKlI" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/I7G8douPKlI/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/3VBsLz5Bd5s" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/3VBsLz5Bd5s/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/izCp2ORdL-M" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/izCp2ORdL-M/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/bSTsQcVTBRA" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/bSTsQcVTBRA/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/eU_mo2AgnJY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/eU_mo2AgnJY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/-AVt_sCBFuE" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/-AVt_sCBFuE/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/eqyqpfdISwk" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/eqyqpfdISwk/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/NIGw_PuZL8g" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/NIGw_PuZL8g/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/AZg8gPgHnuo" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/AZg8gPgHnuo/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Row 2: M/V + more Commercial (scrolls right) -->
+    <div class="video-strip-wrapper">
+      <div class="video-strip reverse" id="strip2">
+        <!-- set 1 -->
+        <a class="video-thumb" href="https://youtu.be/XMgt2e7l6hk" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/XMgt2e7l6hk/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/CHFoZ3W8F-k" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/CHFoZ3W8F-k/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/O4PyGyzZdK0" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/O4PyGyzZdK0/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/Lt8zfb4Mqr0" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/Lt8zfb4Mqr0/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/H12TLzgD-ys" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/H12TLzgD-ys/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/GdnHFGo0RCY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/GdnHFGo0RCY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/ig9rHFEP8Jc" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/ig9rHFEP8Jc/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/o0oW3lPoOXM" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/o0oW3lPoOXM/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/QgkPghvF_5s" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/QgkPghvF_5s/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/otJmvOtDgVY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/otJmvOtDgVY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/vsChOKC30AE" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/vsChOKC30AE/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/8tQiWHXSGN0" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/8tQiWHXSGN0/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/AhmRaCQayv8" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/AhmRaCQayv8/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/5pmctvN0euM" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/5pmctvN0euM/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/mQ6AMpwPHKI" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/mQ6AMpwPHKI/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/AhzM94SLQFc" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/AhzM94SLQFc/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/nKMJJE9XZns" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/nKMJJE9XZns/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/amFLBEz5dtU" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/amFLBEz5dtU/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/3YguDLl46Us" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/3YguDLl46Us/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/7osGrOq45oQ" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/7osGrOq45oQ/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/PuI_6tQQffQ" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/PuI_6tQQffQ/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <!-- set 2 (duplicate) -->
+        <a class="video-thumb" href="https://youtu.be/XMgt2e7l6hk" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/XMgt2e7l6hk/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/CHFoZ3W8F-k" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/CHFoZ3W8F-k/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/O4PyGyzZdK0" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/O4PyGyzZdK0/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/Lt8zfb4Mqr0" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/Lt8zfb4Mqr0/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/H12TLzgD-ys" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/H12TLzgD-ys/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/GdnHFGo0RCY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/GdnHFGo0RCY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/ig9rHFEP8Jc" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/ig9rHFEP8Jc/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/o0oW3lPoOXM" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/o0oW3lPoOXM/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/QgkPghvF_5s" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/QgkPghvF_5s/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+        <a class="video-thumb" href="https://youtu.be/otJmvOtDgVY" target="_blank" rel="noopener">
+          <img src="https://img.youtube.com/vi/otJmvOtDgVY/hqdefault.jpg" alt="" loading="lazy">
+          <div class="video-thumb-overlay"><div class="play-icon"></div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="logo.svg" class="footer-logo-mark" alt="">
+          <span class="footer-logo-text">NOVA</span>
+        </div>
+        <span class="footer-copy">&copy; 2026 Project Nova. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

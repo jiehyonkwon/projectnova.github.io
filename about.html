@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABOUT — PROJECT NOVA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav class="nav scrolled" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.svg" class="nav-logo-mark" alt="">
+        <span class="nav-logo-text">NOVA</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="work.html">WORK</a></li>
+          <li><a href="about.html" class="active">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Hero -->
+  <section class="about-hero">
+    <div class="container">
+      <span class="section-label" data-reveal>ABOUT US</span>
+      <div class="about-hero-layout">
+        <div class="about-hero-left">
+          <h1 class="about-hero-title" data-reveal>
+            사소한 기억과 감정을<br>소중히 여기는<br>작은 저장소
+          </h1>
+        </div>
+        <div class="about-hero-text">
+          <p class="about-hero-desc" data-reveal>
+            노바는 사소한 기억과 감정을 소중히 여기는 작은 저장소입니다.
+            시간이 지나도 잊히지 않을 이야기들을, 따뜻하고 진심 어린 시선으로
+            차곡차곡 담아갑니다.
+          </p>
+          <div class="about-stats">
+            <div class="stat" data-reveal>
+              <span class="stat-num" data-count="10">0</span>
+              <span class="stat-unit">Years+</span>
+              <span class="stat-label">영상 제작 경력</span>
+            </div>
+            <div class="stat" data-reveal>
+              <span class="stat-num" data-count="6">0</span>
+              <span class="stat-unit">Genres</span>
+              <span class="stat-label">제작 가능 장르</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="philosophy">
+    <div class="container">
+      <div class="philosophy-inner">
+        <div class="philosophy-mark">&ldquo;</div>
+        <blockquote class="philosophy-quote" data-reveal>
+          10년간 크고 작은 이야기들을 작업해왔습니다.<br>
+          끝까지 클라이언트의 니즈에 부합한<br>
+          결과물을 만들어냅니다.
+        </blockquote>
+        <p class="philosophy-author" data-reveal>— 대표 권재현</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label" data-reveal>HOW WE WORK</span>
+        <h2 class="section-title" data-reveal>제작 프로세스</h2>
+      </div>
+      <div class="process-timeline">
+        <div class="process-line"></div>
+        <div class="process-step" data-reveal>
+          <div class="step-marker"><div class="step-dot"></div></div>
+          <div class="step-body">
+            <span class="step-num">01</span>
+            <h3>기획 · 상담</h3>
+            <p>클라이언트의 비전과 목표를 깊이 이해하고, 최적의 방향을 함께 설계합니다.</p>
+          </div>
+        </div>
+        <div class="process-step" data-reveal>
+          <div class="step-marker"><div class="step-dot"></div></div>
+          <div class="step-body">
+            <span class="step-num">02</span>
+            <h3>프리 프로덕션</h3>
+            <p>시나리오, 콘티, 캐스팅, 로케이션 등 촬영 전 모든 준비를 완벽히 진행합니다.</p>
+          </div>
+        </div>
+        <div class="process-step" data-reveal>
+          <div class="step-marker"><div class="step-dot"></div></div>
+          <div class="step-body">
+            <span class="step-num">03</span>
+            <h3>프로덕션</h3>
+            <p>전문 장비와 숙련된 크루가 최고 퀄리티의 촬영을 진행합니다.</p>
+          </div>
+        </div>
+        <div class="process-step" data-reveal>
+          <div class="step-marker"><div class="step-dot"></div></div>
+          <div class="step-body">
+            <span class="step-num">04</span>
+            <h3>포스트 프로덕션</h3>
+            <p>편집, 색보정, 사운드 디자인을 통해 완성도 높은 결과물을 전달합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="logo.svg" class="footer-logo-mark" alt="">
+          <span class="footer-logo-text">NOVA</span>
+        </div>
+        <span class="footer-copy">&copy; 2026 Project Nova. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
